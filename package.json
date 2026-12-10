@@ -7,10 +7,10 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "dev": "node init && nodemon --watch src --ext ts --exec ts-node -r tsconfig-paths/register src/server.ts",
-    "build": "node init && prisma generate && tsc -p tsconfig.json && tsc-alias -p tsconfig.json",
-    "start": "node init && node dist/server.js",
-    "start:with-worker": "node init && node dist/server.js --with-worker",
+    "dev": "nodemon --watch src --ext ts --exec ts-node -r tsconfig-paths/register src/server.ts",
+    "build": "prisma generate && tsc -p tsconfig.json && tsc-alias -p tsconfig.json",
+    "start": "node dist/server.js",
+    "start:with-worker": "node dist/server.js --with-worker",
     "worker:email": "node dist/worker.js",
     "worker:email:dev": "ts-node -r tsconfig-paths/register src/worker.ts",
     "lint": "eslint src --ext .ts --max-warnings 0",
